@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-12T02:06:51.838Z",
+  "generatedAt": "2026-12-12T17:41:56.290Z",
   "entries": [
+    {
+      "source": "mastodon",
+      "sourceLabel": "Mastodon",
+      "title": "未だにInstagramとの付き合い方がよくわからない",
+      "url": "https://mstdn.toya.blog/@toya/117772455477660979",
+      "publishedAt": "2026-12-12T08:44:15.000Z",
+      "summary": "未だにInstagramとの付き合い方がよくわからない"
+    },
     {
       "source": "mastodon",
       "sourceLabel": "Mastodon",
@@ -224,14 +232,6 @@
       "url": "https://mstdn.toya.blog/@toya/117562837111635859",
       "publishedAt": "2026-11-05T08:15:33.000Z",
       "summary": "お名前.comでドメイン3つ持ってて、まずひとつCloudflareに移そうと思って、Claudeに教えてもらいながらひとつずつ手順をたどって、ついで？にポートフォリオサイトも簡単なのを作ってもらって設置した。あと2つ……（そのうち2つはとや丼＋ブログ2つ分なのでまた今度やります）https://ayako-m.wor…"
-    },
-    {
-      "source": "mastodon",
-      "sourceLabel": "Mastodon",
-      "title": "お名前ID卒業したくて調べている",
-      "url": "https://mstdn.toya.blog/@toya/117562127660440937",
-      "publishedAt": "2026-11-05T05:15:07.000Z",
-      "summary": "お名前ID卒業したくて調べている"
     },
     {
       "source": "diary",
