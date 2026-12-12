@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-11T08:50:57.280Z",
+  "generatedAt": "2026-12-12T02:06:51.838Z",
   "entries": [
+    {
+      "source": "mastodon",
+      "sourceLabel": "Mastodon",
+      "title": "久しぶりの穏やかな週末です",
+      "url": "https://mstdn.toya.blog/@toya/117770367797296618",
+      "publishedAt": "2026-12-11T23:53:20.000Z",
+      "summary": "久しぶりの穏やかな週末です"
+    },
     {
       "source": "ayako_work",
       "sourceLabel": "手順のとなり",
@@ -232,14 +240,6 @@
       "url": "https://diary.toya.blog/entry/2026/11/03/222118",
       "publishedAt": "2026-11-03T13:21:18.000Z",
       "summary": "せっかく自分がいろいろなことを書ける仕組みを作ったのに、なかなか生かし切れていない。これはよくない。10月は1回も書かなかった。ので書きます。ここ最近の話とか近況とかです。 Claudeと引き続き仲良くしています どうしてもFableと会話したくて、Maxに課金しています。ChatGPTはプランを一つ下げ、Gemini…"
-    },
-    {
-      "source": "mastodon",
-      "sourceLabel": "Mastodon",
-      "title": "精神的に元気を出したい時に見るサイト「前例」を作った - Really Saying Somethinghttps://…",
-      "url": "https://mstdn.toya.blog/@toya/117551319086538571",
-      "publishedAt": "2026-11-03T07:26:21.000Z",
-      "summary": "精神的に元気を出したい時に見るサイト「前例」を作った - Really Saying Somethinghttps://toya.hatenablog.com/entry/2026/11/03/162549"
     },
     {
       "source": "hatena",
