@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-15T15:14:08.670Z",
+  "generatedAt": "2026-12-16T08:21:12.236Z",
   "entries": [
+    {
+      "source": "mastodon",
+      "sourceLabel": "Mastodon",
+      "title": "https://claude.ai/u/toyaClaudeでtoyaが取れたのがうれしくてあちこち書きまわっています。…",
+      "url": "https://mstdn.toya.blog/@toya/117794941906368776",
+      "publishedAt": "2026-12-16T08:02:51.000Z",
+      "summary": "https://claude.ai/u/toyaClaudeでtoyaが取れたのがうれしくてあちこち書きまわっています。うれしい！"
+    },
+    {
+      "source": "bluesky",
+      "sourceLabel": "Bluesky",
+      "title": "claude.ai/u/toya\n取れた！！！！！！",
+      "url": "https://bsky.app/profile/toya.bsky.social/post/3n4rijshr7k2b",
+      "publishedAt": "2026-12-16T07:57:15.086Z",
+      "summary": "claude.ai/u/toya\n取れた！！！！！！"
+    },
+    {
+      "source": "bluesky",
+      "sourceLabel": "Bluesky",
+      "title": "異様に眠い!!!!!!",
+      "url": "https://bsky.app/profile/toya.bsky.social/post/3n4qlki5egc2e",
+      "publishedAt": "2026-12-15T23:18:39.298Z",
+      "summary": "異様に眠い!!!!!!"
+    },
     {
       "source": "bluesky",
       "sourceLabel": "Bluesky",
@@ -122,22 +146,6 @@
       "summary": "私には、1997年くらいに作った「インターネット上の人格」があります。そちらの人格は、複雑怪奇な経緯を辿り、今も元気にやっています。ご存じの方も多いかと思います。 来年（2027年）でざっくり「ネットに人格を持って30年」になります。2026年のアドベントカレンダーという形を借りて、今に至るまでの流れを、25回にわけて…"
     },
     {
-      "source": "bluesky",
-      "sourceLabel": "Bluesky",
-      "title": "#yapcjapan\n\nLarry氏とツーショット撮ってもらっちゃいました。家宝にします。プリントしてどっかに貼ります",
-      "url": "https://bsky.app/profile/toya.bsky.social/post/3n3higamhps2x",
-      "publishedAt": "2026-11-29T15:03:26.692Z",
-      "summary": "#yapcjapan\n\nLarry氏とツーショット撮ってもらっちゃいました。家宝にします。プリントしてどっかに貼ります"
-    },
-    {
-      "source": "bluesky",
-      "sourceLabel": "Bluesky",
-      "title": "#yapcjapan \nYAPC::Tokyo 2026、お疲れ様でした！\n\n私はスタッフとしての参加で、裏方にだいたい…",
-      "url": "https://bsky.app/profile/toya.bsky.social/post/3n3hifb4yhk2x",
-      "publishedAt": "2026-11-29T15:02:53.676Z",
-      "summary": "#yapcjapan \nYAPC::Tokyo 2026、お疲れ様でした！\n\n私はスタッフとしての参加で、裏方にだいたいおり、セッションとしては @lestrrat.bsky.social さんのキーノートしか聴けていないのですが、私がインターネット企業に入る道を作ってくれたlestrratさんが、かつて出会った場であ…"
-    },
-    {
       "source": "mastodon",
       "sourceLabel": "Mastodon",
       "title": "なんだかとにかくてんてこまいで、とりあえず落ち着いたふりだけをしている",
@@ -224,14 +232,6 @@
       "url": "https://blog.ayako-m.work/entry/2026/11/05/213957",
       "publishedAt": "2026-11-05T12:39:57.000Z",
       "summary": "本名のポートフォリオサイトを作った。https://ayako-m.work/ で見られる。 ayako-m.work これまで自分用のページはGitHub Pagesに置いてきたのだけれど、あのURLにはGitHubのアカウント名が入る。本名のサイトをそこに置くと、別名義で書いているものと名前がつながってしまう。持っ…"
-    },
-    {
-      "source": "mastodon",
-      "sourceLabel": "Mastodon",
-      "title": "お名前.comでドメイン3つ持ってて、まずひとつCloudflareに移そうと思って、Claudeに教えてもらいながらひ…",
-      "url": "https://mstdn.toya.blog/@toya/117562837111635859",
-      "publishedAt": "2026-11-05T08:15:33.000Z",
-      "summary": "お名前.comでドメイン3つ持ってて、まずひとつCloudflareに移そうと思って、Claudeに教えてもらいながらひとつずつ手順をたどって、ついで？にポートフォリオサイトも簡単なのを作ってもらって設置した。あと2つ……（そのうち2つはとや丼＋ブログ2つ分なのでまた今度やります）https://ayako-m.wor…"
     },
     {
       "source": "diary",
