@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-16T19:15:51.207Z",
+  "generatedAt": "2026-12-17T01:41:45.033Z",
   "entries": [
+    {
+      "source": "mastodon",
+      "sourceLabel": "Mastodon",
+      "title": "はてなブログ Advent Calendar 2026 17日目の記事です!!!2026年買ってよかったもの - Rea…",
+      "url": "https://mstdn.toya.blog/@toya/117798090153992705",
+      "publishedAt": "2026-12-16T21:23:29.000Z",
+      "summary": "はてなブログ Advent Calendar 2026 17日目の記事です!!!2026年買ってよかったもの - Really Saying Somethinghttps://toya.hatenablog.com/entry/2026/12/17/050000"
+    },
+    {
+      "source": "bluesky",
+      "sourceLabel": "Bluesky",
+      "title": "はてなブログ Advent Calendar 2026 17日目の記事です\n\n2026年買ってよかったもの - Real…",
+      "url": "https://bsky.app/profile/toya.bsky.social/post/3n4svkygq222s",
+      "publishedAt": "2026-12-16T21:23:13.280Z",
+      "summary": "はてなブログ Advent Calendar 2026 17日目の記事です\n\n2026年買ってよかったもの - Really Saying Something\ntoya.hatenablog.com/entry/2026/1..."
+    },
+    {
+      "source": "hatena",
+      "sourceLabel": "ブログ (はてな)",
+      "title": "2026年買ってよかったもの",
+      "url": "https://toya.hatenablog.com/entry/2026/12/17/050000",
+      "publishedAt": "2026-12-16T20:00:00.000Z",
+      "summary": "この記事は、はてなブログ Advent Calendar 2026 17日目の記事です。気づけば12月も後半になってしまいました！！！！はや！ついこの間12月になったばかりなのに！！！YAPC::Tokyo 2026があったので時節の感覚がバグっているという自覚はあります。というわけで、年末といえば、の「買ってよかった…"
+    },
     {
       "source": "mastodon",
       "sourceLabel": "Mastodon",
@@ -104,14 +128,6 @@
       "url": "https://bsky.app/profile/toya.bsky.social/post/3n3vevfddjc2r",
       "publishedAt": "2026-12-05T03:37:36.318Z",
       "summary": "blue sky"
-    },
-    {
-      "source": "bluesky",
-      "sourceLabel": "Bluesky",
-      "title": "YAPCから1週間経ってるのが信じられない（その後仕事で忙しくてあっという間）",
-      "url": "https://bsky.app/profile/toya.bsky.social/post/3n3uqfghbcs2s",
-      "publishedAt": "2026-12-04T21:30:45.790Z",
-      "summary": "YAPCから1週間経ってるのが信じられない（その後仕事で忙しくてあっという間）"
     },
     {
       "source": "ayako_work",
@@ -218,14 +234,6 @@
       "summary": "ここ3ヶ月くらい政治的なツイート（Xはポストと呼んでいるが）に時間を割けなかったこともあったから、難を逃れている感じがあるけど、私にもリスクはあるだろうな～～～～～～"
     },
     {
-      "source": "mastodon",
-      "sourceLabel": "Mastodon",
-      "title": "X（という名前の謎のSNS）で信頼できるアカウントが立て続けに凍結されたので、本当にX依存はやばいなと思って、分散活動を…",
-      "url": "https://mstdn.toya.blog/@toya/117568905795616691",
-      "publishedAt": "2026-11-06T09:58:53.000Z",
-      "summary": "X（という名前の謎のSNS）で信頼できるアカウントが立て続けに凍結されたので、本当にX依存はやばいなと思って、分散活動を開始しています。めんどくさいけど自衛のためだから。あとはてなブログ最高（お気持ち）"
-    },
-    {
       "source": "ayako_work",
       "sourceLabel": "手順のとなり",
       "title": "ポートフォリオサイトを作って、ドメインの置き場を一つにした",
@@ -328,14 +336,6 @@
       "url": "https://toya.hatenablog.com/entry/2026/10/11/165917",
       "publishedAt": "2026-10-11T07:59:17.000Z",
       "summary": "以下は、Claudeが、私のはてなブックマークの2026年10月3日〜10月9日分から抽出して分析してくれた内容です。まるっきりAI任せで編集も入れておらず、かつ私の記録のためだけの試みです。 前週はChatGPTとClaudeの2つ分載せたのですが、Claudeの方が好みだったので、今回はClaude版です。 対象期…"
-    },
-    {
-      "source": "hatena",
-      "sourceLabel": "ブログ (はてな)",
-      "title": "今週のはてなブックマーク週報（2026年9月26日〜10月2日分）",
-      "url": "https://toya.hatenablog.com/entry/2026/10/04/230811",
-      "publishedAt": "2026-10-04T14:08:11.000Z",
-      "summary": "以下は、Claudeが、私のはてなブックマークの2026年9月26日〜10月2日分から抽出して分析してくれた内容です。まるっきりAI任せで編集も入れておらず、かつ私の記録のためだけの試みです。ChatGPTとほとんど同じプロンプトで出したつもりが、だいぶ趣が異なる結果になったので、そのまま記録しました。 対象期間 20…"
     },
     {
       "source": "ayako_work",
