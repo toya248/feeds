@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-18T03:51:21.663Z",
+  "generatedAt": "2026-12-18T11:56:45.706Z",
   "entries": [
+    {
+      "source": "hatena",
+      "sourceLabel": "ブログ (はてな)",
+      "title": "そーだいさんをとめろ",
+      "url": "https://toya.hatenablog.com/entry/2026/12/18/163000",
+      "publishedAt": "2026-12-18T07:30:00.000Z",
+      "summary": "この記事は、そーだいなる Advent Calendar 2026の18日目の記事です。写真でピントを特定の位置に固定するという意味合いで、「とめる」という表現を使うことがあります。私はいろいろなイベントやカンファレンス等で、 id:Soudai さんの写真を撮ることが多いです。たとえばこれらは、しゃべっているそーだい…"
+    },
     {
       "source": "bluesky",
       "sourceLabel": "Bluesky",
@@ -114,28 +122,12 @@
       "summary": "blog.ayako-m.work 続きです。 Web日記を書いていた頃、「アンテナ」という、Webサイトを巡回して更新情報を取得するソフトウェアがありました。手動登録制のリンク集だった「日記猿人（日記才人）」やその後できた「ReadMe!」「テキスト庵」ではなく、自動で更新情報を取ってきてWeb上に表示する、CGIに…"
     },
     {
-      "source": "bluesky",
-      "sourceLabel": "Bluesky",
-      "title": "無性に食べたくなって星乃珈琲店で食べた",
-      "url": "https://bsky.app/profile/toya.bsky.social/post/3n3xvj5xk2c2p",
-      "publishedAt": "2026-12-06T03:40:19.021Z",
-      "summary": "無性に食べたくなって星乃珈琲店で食べた"
-    },
-    {
       "source": "ayako_work",
       "sourceLabel": "手順のとなり",
       "title": "lestrratさんとの出会い（極めて私的なアドベントカレンダー4日目）",
       "url": "https://blog.ayako-m.work/entry/2026/12/05/200851",
       "publishedAt": "2026-12-05T11:08:51.000Z",
       "summary": "blog.ayako-m.work 続きです。 Web日記サイトのリンク集である「日記猿人」（のちに「日記才人」に改名）を拠点にWeb日記を更新していた私は、同じように日記を書いている人と交流するようになります。具体的には「オフ会」に出たり飲み会に行ったり……多種多様な属性の方と知り合ったり、仲良くしたり、けんかしたり…"
-    },
-    {
-      "source": "bluesky",
-      "sourceLabel": "Bluesky",
-      "title": "(本文なし)",
-      "url": "https://bsky.app/profile/toya.bsky.social/post/3n3vrlqz5zk2y",
-      "publishedAt": "2026-12-05T07:24:51.667Z",
-      "summary": ""
     },
     {
       "source": "ayako_work",
@@ -328,14 +320,6 @@
       "url": "https://blog.ayako-m.work/entry/2026/10/12/180304",
       "publishedAt": "2026-10-12T09:03:04.000Z",
       "summary": "10月に入って、体調がかなり上向きになってきました。 8月・9月は本当にいろいろとひどかったのですが、10月に入って、朝に「泥の中を這いずり回るような二度寝」へ沈むようなことがなくなり、ちょっとずつ日の光を浴び、昼食をUberEatsに頼らなくてもよくなって、これは目に見える改善が起きたぞ、と喜んでいます。9月の長雨が…"
-    },
-    {
-      "source": "hatena",
-      "sourceLabel": "ブログ (はてな)",
-      "title": "今週のはてなブックマーク週報（2026年10月3日〜10月9日分）",
-      "url": "https://toya.hatenablog.com/entry/2026/10/11/165917",
-      "publishedAt": "2026-10-11T07:59:17.000Z",
-      "summary": "以下は、Claudeが、私のはてなブックマークの2026年10月3日〜10月9日分から抽出して分析してくれた内容です。まるっきりAI任せで編集も入れておらず、かつ私の記録のためだけの試みです。 前週はChatGPTとClaudeの2つ分載せたのですが、Claudeの方が好みだったので、今回はClaude版です。 対象期…"
     },
     {
       "source": "ayako_work",
