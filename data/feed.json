@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-18T21:33:48.268Z",
+  "generatedAt": "2026-12-19T03:46:37.630Z",
   "entries": [
+    {
+      "source": "mastodon",
+      "sourceLabel": "Mastodon",
+      "title": "おーMastodonの見た目が変わったー",
+      "url": "https://mstdn.toya.blog/@toya/117810314715569247",
+      "publishedAt": "2026-12-19T01:12:21.000Z",
+      "summary": "おーMastodonの見た目が変わったー"
+    },
     {
       "source": "hatena",
       "sourceLabel": "ブログ (はてな)",
@@ -216,14 +224,6 @@
       "url": "https://mstdn.toya.blog/@toya/117590469454882169",
       "publishedAt": "2026-11-10T05:22:49.000Z",
       "summary": "仙台にいたら揺れた"
-    },
-    {
-      "source": "mastodon",
-      "sourceLabel": "Mastodon",
-      "title": "そうか「不定愁訴」という言葉があったかー。まさに私のここ3ヶ月それじゃん……",
-      "url": "https://mstdn.toya.blog/@toya/117569502981567162",
-      "publishedAt": "2026-11-06T12:30:46.000Z",
-      "summary": "そうか「不定愁訴」という言葉があったかー。まさに私のここ3ヶ月それじゃん……"
     },
     {
       "source": "ayako_work",
